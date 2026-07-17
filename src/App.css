@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f5f5;
+  color: black;
+  text-align: center;
+}
+
+.dark {
+  background: #222;
+  color: white;
+}
+
+.card {
+  width: 500px;
+  margin: 25px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dark .card {
+  background: #333;
+  color: white;
+}
+
+.btn {
+  padding: 10px 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  background: royalblue;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.input {
+  width: 250px;
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.textarea {
+  width: 300px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.danger {
+  color: red;
+}
